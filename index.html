@@ -13,16 +13,20 @@
 
 <style>
 :root {
-    --bg: #F7F2E9;
-    --panel: #FFFCF6;
-    --text: #49372D;
-    --muted: #75685F;
-    --brown: #6B4938;
-    --cream: #F7F2E9;
-    --baby-blue: #A9D6E5;
-    --line: rgba(91,65,49,.16);
-    --cyan: #A9D6E5;
-    --purple: #8FC5D8;
+    --bg: #F7F8EF;
+    --panel: #FFFFFF;
+    --text: #26382B;
+    --muted: #68776B;
+
+    --green: #285C3A;
+    --dark-green: #19452B;
+    --yellow: #F2C94C;
+
+    --cream: #F7F8EF;
+    --light-green: #E5EFDF;
+    --light-yellow: #FFF4CC;
+
+    --line: rgba(40,92,58,.16);
 }
 
 * {
@@ -59,9 +63,9 @@ header {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: #6B4938;
-    border-bottom: 1px solid rgba(255,255,255,.15);
-    box-shadow: 0 4px 18px rgba(55,35,24,.12);
+    background: var(--dark-green);
+    border-bottom: 1px solid rgba(255,255,255,.12);
+    box-shadow: 0 4px 18px rgba(25,69,43,.12);
 }
 
 .navbar {
@@ -72,13 +76,13 @@ header {
 }
 
 .logo {
-    font: 700 21px 'Space Grotesk';
+    font: 700 21px 'Space Grotesk', sans-serif;
     letter-spacing: 2px;
-    color: #F7F2E9;
+    color: #FFFFFF;
 }
 
 .logo span {
-    color: #A9D6E5;
+    color: var(--yellow);
 }
 
 nav {
@@ -89,24 +93,24 @@ nav {
 
 nav a {
     font-size: 13px;
-    color: #F7F2E9;
+    color: #FFFFFF;
     transition: .3s;
 }
 
 nav a:hover {
-    color: #A9D6E5;
+    color: var(--yellow);
 }
 
 .menu-btn {
     display: none;
     background: none;
     border: 0;
-    color: #F7F2E9;
+    color: #FFFFFF;
     font-size: 25px;
     cursor: pointer;
 }
 
-/* HERO SECTION */
+/* HERO */
 
 .hero {
     display: block;
@@ -114,13 +118,12 @@ nav a:hover {
     max-width: none;
     min-height: 660px;
     padding: 0;
-
     background:
         linear-gradient(
             90deg,
-            rgba(247,242,233,.97) 0%,
-            rgba(247,242,233,.91) 48%,
-            rgba(247,242,233,.63) 100%
+            rgba(247,248,239,.97) 0%,
+            rgba(247,248,239,.91) 48%,
+            rgba(247,248,239,.65) 100%
         ),
         url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2000&q=85")
         center / cover no-repeat;
@@ -137,37 +140,37 @@ nav a:hover {
 
 .available {
     display: inline-block;
-    background: rgba(255,252,246,.82);
-    border: 1px solid rgba(91,65,49,.22);
+    background: var(--light-green);
+    border: 1px solid var(--line);
     padding: 7px 14px;
     border-radius: 30px;
-    color: #527C65;
+    color: var(--green);
     font-size: 11px;
     letter-spacing: 1px;
     margin-bottom: 25px;
 }
 
 .hero h1 {
-    font: 700 clamp(48px,7vw,83px)/1.05 'Space Grotesk';
+    font: 700 clamp(48px,7vw,83px)/1.05 'Space Grotesk', sans-serif;
     letter-spacing: -4px;
     margin-bottom: 15px;
-    color: #6B4938;
+    color: var(--dark-green);
 }
 
 .gradient {
     background: none;
-    color: #6B4938;
-    -webkit-text-fill-color: #6B4938;
+    color: var(--green);
+    -webkit-text-fill-color: var(--green);
 }
 
 .hero h2 {
-    font: 500 19px 'Space Grotesk';
+    font: 500 19px 'Space Grotesk', sans-serif;
     margin-bottom: 20px;
-    color: #6B4938;
+    color: var(--green);
 }
 
 .hero p {
-    color: #75685F;
+    color: var(--muted);
     max-width: 560px;
     font-size: 15px;
 }
@@ -196,29 +199,29 @@ nav a:hover {
 
 .primary,
 .ribara-btn {
-    background: #A9D6E5;
-    color: #294653;
-    border: 1px solid #A9D6E5;
+    background: var(--yellow);
+    color: var(--dark-green);
+    border: 1px solid var(--yellow);
 }
 
 .primary:hover,
 .ribara-btn:hover {
-    background: #8FC5D8;
-    border-color: #8FC5D8;
-    color: #294653;
+    background: #E5B832;
+    border-color: #E5B832;
+    color: var(--dark-green);
 }
 
 .secondary {
-    background: #FFFCF6;
-    color: #6B4938;
-    border: 1px solid rgba(91,65,49,.25);
+    background: #FFFFFF;
+    color: var(--green);
+    border: 1px solid var(--line);
 }
 
 .secondary:hover {
-    background: #EFE5D7;
+    background: var(--light-green);
 }
 
-/* HERO PROFILE */
+/* PROFILE */
 
 .profile {
     width: 100%;
@@ -226,10 +229,10 @@ nav a:hover {
     margin: auto;
     text-align: center;
     padding: 17px;
-    background: #FFFCF6;
-    border: 1px solid rgba(91,65,49,.18);
+    background: #FFFFFF;
+    border: 1px solid var(--line);
     border-radius: 15px;
-    box-shadow: 0 25px 65px rgba(65,45,32,.18);
+    box-shadow: 0 25px 65px rgba(25,69,43,.13);
     transform: rotate(2deg);
 }
 
@@ -239,18 +242,18 @@ nav a:hover {
     object-fit: cover;
     border-radius: 10px;
     display: block;
-    background: #E8DED0;
+    background: var(--light-green);
 }
 
 .profile h3 {
-    font: 600 22px 'Space Grotesk';
+    font: 600 22px 'Space Grotesk', sans-serif;
     margin-top: 15px;
-    color: #6B4938;
+    color: var(--dark-green);
 }
 
 .profile p {
     font-size: 11px;
-    color: #527F91;
+    color: var(--green);
     letter-spacing: 2px;
     margin-top: 4px;
 }
@@ -266,19 +269,19 @@ section:not(.hero) {
 }
 
 .section-title small {
-    color: #6B4938;
+    color: var(--green);
     letter-spacing: 2px;
     font-size: 11px;
 }
 
 .section-title h2 {
-    font: 600 clamp(32px,5vw,48px) 'Space Grotesk';
+    font: 600 clamp(32px,5vw,48px) 'Space Grotesk', sans-serif;
     margin-top: 10px;
-    color: #6B4938;
+    color: var(--dark-green);
 }
 
 .section-title p {
-    color: #75685F;
+    color: var(--muted);
     max-width: 600px;
     margin-top: 12px;
     font-size: 14px;
@@ -302,7 +305,7 @@ section:not(.hero) {
 }
 
 .about-text p {
-    color: #75685F;
+    color: var(--muted);
     font-size: 14px;
     margin-bottom: 15px;
 }
@@ -316,12 +319,12 @@ section:not(.hero) {
 
 .facts strong {
     display: block;
-    font: 600 23px 'Space Grotesk';
-    color: #6B4938;
+    font: 600 23px 'Space Grotesk', sans-serif;
+    color: var(--green);
 }
 
 .facts small {
-    color: #75685F;
+    color: var(--muted);
 }
 
 /* SKILLS */
@@ -333,27 +336,27 @@ section:not(.hero) {
 }
 
 .skill {
-    background: #FFFCF6;
+    background: #FFFFFF;
     border: 1px solid var(--line);
     border-radius: 10px;
     padding: 25px;
     transition: .3s;
-    box-shadow: 0 8px 24px rgba(83,59,43,.05);
+    box-shadow: 0 8px 24px rgba(25,69,43,.05);
 }
 
 .skill:hover {
     transform: translateY(-5px);
-    border-color: #A9D6E5;
+    border-color: var(--green);
 }
 
 .skill h3 {
-    font: 600 18px 'Space Grotesk';
+    font: 600 18px 'Space Grotesk', sans-serif;
     margin-bottom: 10px;
-    color: #6B4938;
+    color: var(--dark-green);
 }
 
 .skill p {
-    color: #75685F;
+    color: var(--muted);
     font-size: 13px;
 }
 
@@ -367,10 +370,10 @@ section:not(.hero) {
 .tags span {
     font-size: 10px;
     padding: 5px 10px;
-    border: 1px solid rgba(91,65,49,.13);
+    border: 1px solid rgba(40,92,58,.13);
     border-radius: 20px;
-    color: #527F91;
-    background: #EDF5F7;
+    color: var(--green);
+    background: var(--light-green);
 }
 
 /* PROJECTS */
@@ -382,26 +385,26 @@ section:not(.hero) {
 }
 
 .project {
-    background: #FFFCF6;
+    background: #FFFFFF;
     border: 1px solid var(--line);
     border-radius: 12px;
     overflow: hidden;
     transition: .3s;
-    box-shadow: 0 8px 24px rgba(83,59,43,.05);
+    box-shadow: 0 8px 24px rgba(25,69,43,.05);
 }
 
 .project:hover {
     transform: translateY(-5px);
-    border-color: #A9D6E5;
+    border-color: var(--green);
 }
 
 .project-image {
     height: 180px;
     display: grid;
     place-items: center;
-    background: linear-gradient(135deg,#E9DFD1,#D9EAF0);
-    font: 700 35px 'Space Grotesk';
-    color: #6B4938;
+    background: var(--light-green);
+    font: 700 35px 'Space Grotesk', sans-serif;
+    color: var(--dark-green);
 }
 
 .project-content {
@@ -409,13 +412,13 @@ section:not(.hero) {
 }
 
 .project-content h3 {
-    font: 600 19px 'Space Grotesk';
+    font: 600 19px 'Space Grotesk', sans-serif;
     margin-bottom: 10px;
-    color: #6B4938;
+    color: var(--dark-green);
 }
 
 .project-content p {
-    color: #75685F;
+    color: var(--muted);
     font-size: 13px;
 }
 
@@ -424,7 +427,7 @@ section:not(.hero) {
 }
 
 .project summary {
-    color: #527F91;
+    color: var(--green);
     font-size: 12px;
     cursor: pointer;
     font-weight: 600;
@@ -436,7 +439,7 @@ section:not(.hero) {
 
 .project details ul {
     margin: 10px 0 0 18px;
-    color: #75685F;
+    color: var(--muted);
     font-size: 12px;
 }
 
@@ -449,21 +452,21 @@ section:not(.hero) {
 }
 
 .document {
-    background: #FFFCF6;
+    background: #FFFFFF;
     border: 1px solid var(--line);
     padding: 25px;
     border-radius: 12px;
 }
 
 .document h3 {
-    font: 600 20px 'Space Grotesk';
+    font: 600 20px 'Space Grotesk', sans-serif;
     margin-bottom: 10px;
-    color: #6B4938;
+    color: var(--dark-green);
 }
 
 .document p {
     font-size: 13px;
-    color: #75685F;
+    color: var(--muted);
     margin-bottom: 17px;
 }
 
@@ -475,19 +478,24 @@ section:not(.hero) {
 .certificate strong {
     display: block;
     font-size: 13px;
+    color: var(--text);
 }
 
 .certificate small {
     display: block;
-    color: #75685F;
+    color: var(--muted);
     font-size: 11px;
     margin: 4px 0 10px;
 }
 
 .certificate a {
-    color: #527F91;
+    color: var(--green);
     font-size: 12px;
     margin-right: 15px;
+}
+
+.certificate a:hover {
+    text-decoration: underline;
 }
 
 /* SERVICES */
@@ -500,37 +508,45 @@ section:not(.hero) {
 
 .service {
     padding: 23px;
-    border-bottom: 1px solid var(--line);
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.service:hover {
+    border-color: var(--green);
+    transform: translateY(-3px);
 }
 
 .service h3 {
-    font: 600 17px 'Space Grotesk';
+    font: 600 17px 'Space Grotesk', sans-serif;
     margin-bottom: 7px;
-    color: #6B4938;
+    color: var(--dark-green);
 }
 
 .service p {
     font-size: 13px;
-    color: #75685F;
+    color: var(--muted);
 }
 
 /* CONTACT */
 
 .contact-box {
-    background: #EFE7DA;
-    border: 1px solid rgba(91,65,49,.16);
+    background: var(--light-yellow);
+    border: 1px solid rgba(40,92,58,.15);
     border-radius: 15px;
     padding: 45px;
     text-align: center;
 }
 
 .contact-box h2 {
-    font: 600 clamp(30px,5vw,45px) 'Space Grotesk';
-    color: #6B4938;
+    font: 600 clamp(30px,5vw,45px) 'Space Grotesk', sans-serif;
+    color: var(--dark-green);
 }
 
 .contact-box > p {
-    color: #75685F;
+    color: var(--muted);
     font-size: 14px;
     margin: 12px auto 25px;
     max-width: 550px;
@@ -545,30 +561,30 @@ section:not(.hero) {
 .contact-form label {
     display: block;
     font-size: 12px;
-    color: #6B4938;
+    color: var(--dark-green);
     margin: 14px 0 6px;
 }
 
 .contact-form input,
 .contact-form textarea {
     width: 100%;
-    background: #FFFCF6;
-    color: #49372D;
-    border: 1px solid rgba(91,65,49,.22);
+    background: #FFFFFF;
+    color: var(--text);
+    border: 1px solid var(--line);
     border-radius: 6px;
     padding: 13px;
-    font: 13px 'DM Sans';
+    font: 13px 'DM Sans', sans-serif;
 }
 
 .contact-form input::placeholder,
 .contact-form textarea::placeholder {
-    color: #9A8B7E;
+    color: #89958A;
 }
 
 .contact-form input:focus,
 .contact-form textarea:focus {
-    outline: 2px solid rgba(169,214,229,.75);
-    border-color: #83B9CC;
+    outline: 2px solid rgba(40,92,58,.2);
+    border-color: var(--green);
 }
 
 .contact-form textarea {
@@ -590,7 +606,7 @@ section:not(.hero) {
 }
 
 .contact-links a {
-    color: #527F91;
+    color: var(--green);
 }
 
 .contact-links a:hover {
@@ -603,9 +619,10 @@ footer {
     text-align: center;
     padding: 30px 10px;
     border-top: 1px solid var(--line);
-    color: #75685F;
+    color: var(--muted);
     font-size: 11px;
     margin-top: 70px;
+    background: var(--light-green);
 }
 
 /* RESPONSIVE */
@@ -649,10 +666,10 @@ footer {
         left: 0;
         width: 100%;
         padding: 20px;
-        background: #6B4938;
+        background: var(--dark-green);
         flex-direction: column;
         border-bottom: 1px solid rgba(255,255,255,.15);
-        box-shadow: 0 12px 25px rgba(65,45,32,.12);
+        box-shadow: 0 12px 25px rgba(25,69,43,.12);
     }
 
     nav.open {
@@ -660,19 +677,19 @@ footer {
     }
 
     nav a {
-        color: #F7F2E9;
+        color: #FFFFFF;
     }
 
     nav a:hover {
-        color: #A9D6E5;
+        color: var(--yellow);
     }
 
     .hero {
         min-height: auto;
         background:
             linear-gradient(
-                rgba(247,242,233,.92),
-                rgba(247,242,233,.94)
+                rgba(247,248,239,.94),
+                rgba(247,248,239,.96)
             ),
             url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85")
             center / cover no-repeat;
@@ -701,6 +718,22 @@ footer {
         gap: 15px;
     }
 }
+
+@media(max-width:380px) {
+    .hero h1 {
+        font-size: 45px;
+        letter-spacing: -2px;
+    }
+
+    .buttons .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .facts {
+        gap: 20px;
+    }
+}
 </style>
 </head>
 
@@ -710,7 +743,10 @@ footer {
     <div class="container navbar">
         <a href="#home" class="logo">WANGILA<span>.</span></a>
 
-        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+        <button class="menu-btn" id="menuBtn"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="navigation">☰</button>
 
         <nav id="navigation">
             <a href="#home">Home</a>
@@ -718,6 +754,7 @@ footer {
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
             <a href="#documents">Credentials</a>
+            <a href="#services">Services</a>
             <a href="#contact">Contact</a>
         </nav>
     </div>
@@ -748,17 +785,16 @@ footer {
 
             <div class="buttons">
                 <a href="#projects" class="btn primary">Explore My Work ↗</a>
-
                 <a href="#contact" class="btn secondary">Contact Me</a>
 
-                <a href="assets/cv.pdf" class="btn secondary" target="_blank" rel="noopener noreferrer">
+                <a href="assets/cv.pdf" class="btn secondary"
+                   target="_blank" rel="noopener noreferrer">
                     View My CV
                 </a>
 
                 <a href="https://uoem.ribara.co/employability/wangila_d_walubengo_21755_019fbcfc"
                    class="btn ribara-btn"
-                   target="_blank"
-                   rel="noopener noreferrer">
+                   target="_blank" rel="noopener noreferrer">
                     Ribara Profile ↗
                 </a>
             </div>
@@ -1208,7 +1244,7 @@ footer {
 
     <div class="contact-box">
 
-        <small style="color:#6B4938;letter-spacing:2px">
+        <small style="color:var(--green);letter-spacing:2px">
             06 / GET IN TOUCH
         </small>
 
@@ -1218,8 +1254,6 @@ footer {
             Have an opportunity, project or collaboration in mind?
             I would be glad to hear from you.
         </p>
-
-        <!-- CONTACT FORM -->
 
         <form class="contact-form"
               action="https://formsubmit.co/walubengo.tech@gmail.com"
@@ -1249,8 +1283,6 @@ footer {
             </button>
 
         </form>
-
-        <!-- CONTACT LINKS -->
 
         <div class="contact-links">
 
@@ -1293,20 +1325,30 @@ footer {
 </footer>
 
 <script>
-
 // MOBILE NAVIGATION
 
 const menuBtn = document.getElementById("menuBtn");
 const navigation = document.getElementById("navigation");
 
 menuBtn.addEventListener("click", () => {
-    navigation.classList.toggle("open");
+    const isOpen = navigation.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", isOpen);
 });
 
 navigation.querySelectorAll("a").forEach(link => {
     link.addEventListener("click", () => {
         navigation.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
     });
+});
+
+// CLOSE MENU WHEN ESCAPE IS PRESSED
+
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+        navigation.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+    }
 });
 
 // AUTOMATIC COPYRIGHT YEAR
@@ -1322,12 +1364,13 @@ projectDetails.forEach(detail => {
     detail.addEventListener("toggle", () => {
         if (detail.open) {
             projectDetails.forEach(other => {
-                if (other !== detail) other.open = false;
+                if (other !== detail) {
+                    other.open = false;
+                }
             });
         }
     });
 });
-
 </script>
 
 </body>
